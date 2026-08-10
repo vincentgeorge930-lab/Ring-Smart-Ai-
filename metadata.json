@@ -1,0 +1,6 @@
+{
+  "name": "Ring-Smart AI",
+  "description": "Think smarter. Create better. Modern AI workspace powered by Gemini with persistent chat, memory, and Live Mode voice.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
